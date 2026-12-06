@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>멀티 알람 타이머 스톱워치 개인정보처리방침</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: #252830;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Malgun Gothic", sans-serif;
+      font-size: 1rem;
+      line-height: 1.75;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 48rem; margin: 0 auto; padding: 2.25rem 1.25rem 3rem; }
+    header { padding-bottom: 1.25rem; border-bottom: 2px solid #33384c; }
+    h1, h2 { color: #181c2a; line-height: 1.4; word-break: keep-all; }
+    h1 { margin: 0 0 .65rem; font-size: clamp(1.6rem, 4vw, 2.15rem); }
+    h2 { margin: 1.8rem 0 .5rem; font-size: 1.2rem; }
+    p, dl { margin: .55rem 0; }
+    ul { margin: .5rem 0; padding-inline-start: 1.3rem; }
+    li + li { margin-top: .35rem; }
+    dt { margin-top: .85rem; font-weight: 700; }
+    dd { margin: .15rem 0 .7rem; }
+    a { color: #24499a; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .date { margin: 0; color: #505560; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>멀티 알람 타이머 스톱워치 개인정보처리방침</h1>
+      <p class="date">공고일 및 시행일 <time datetime="2026-12-06">2026년 12월 6일</time></p>
+    </header>
+
+    <p>팔천조가 제공하는 ‘멀티 알람 타이머 스톱워치’는 회원가입 없이 이용할 수 있습니다.
+      알람과 측정 기록은 기기에 저장되며 개발자의 서버로 전송되지 않습니다.
+      날씨, 지도, 장소 검색을 이용할 때 기기에서 외부 서비스로 전달되는 정보는 아래와 같습니다.</p>
+
+    <section>
+      <h2>1. 기기에 저장하는 정보와 이용 목적</h2>
+      <ul>
+        <li><strong>알람과 타이머.</strong> 예약과 재생에 필요한 이름, 시각, 반복 요일, 다시 울림, 진동, 소리·음량 설정, 타이머 진행 상태와 최근 알람 기록을 보관합니다. 직접 고른 소리는 다시 재생할 수 있도록 파일의 이름과 참조 정보를 저장합니다.</li>
+        <li><strong>일반 스톱워치.</strong> 측정 제목, 공부·휴식 등 사용자가 선택한 분류, 시작·종료 시각과 경과 시간을 보관합니다. 측정 종료 시 확인할 수 있는 지역명, 외부 기온, GPS 속도도 기록에 포함됩니다.</li>
+        <li><strong>목표 지점 스톱워치.</strong> 출발지·도착지, 집·직장으로 지정한 장소와 최근 선택한 장소의 이름·좌표를 보관합니다. 자동 측정에는 경로 설정과 진행 상태를, 완료 기록에는 경로명, 출발·도착 시각, 경과 시간과 확인된 도착지 정보·속도를 저장합니다. 전체 이동 궤적은 기록하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 위치를 사용하는 시점과 제어 방법</h2>
+      <p>1.0.66부터 지역 날씨와 온라인 지도·주소 조회는 각각 기본으로 꺼져 있습니다. 위치 권한을 허용하고 상단 날씨 칸에서 동의하면 앱을 사용하는 동안 예보를 조회합니다. 같은 칸의 ‘날씨 끄기’로 철회할 수 있습니다. 날씨에는 대략적인 위치로도 충분합니다. GPS 속도와 경로의 출발·도착 판정에는 정확한 위치를 사용합니다.</p>
+      <p>목표 지점 스톱워치에서 직접 ‘자동 측정 대기’를 켜면 진행 알림이 표시되고, 화면을 끄거나 다른 앱으로 이동해도 해당 경로의 위치 측정이 이어집니다. 측정이 완료되거나 사용자가 일시정지 또는 해제하면 그 경로의 추적이 멈춥니다.</p>
+      <p>휴대전화의 앱 권한 설정에서 위치 접근을 끌 수 있습니다. 기본 시각 알람과 카운트다운은 위치 권한 없이도 이용할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>3. 외부 서비스로 전달되는 정보</h2>
+      <dl>
+        <dt>지역 예보 · 노르웨이 기상연구소(MET Norway)</dt>
+        <dd>날씨를 켜면 기기가 위도와 경도를 각각 0.05도 단위로 반올림한 뒤 HTTPS로 노르웨이 오슬로의 MET Norway 서버에 직접 전송합니다. 서버는 접속 IP 주소와 요청한 예보 격자를 받습니다. 기온과 날씨는 해당 지역의 예보입니다. MET Norway는 서비스 운영과 보안을 위해 IP 주소를 최대 90일 보관한다고 안내합니다. 제공처 문의는 post@met.no입니다. 날씨를 켜지 않아도 알람 및 GPS 측정을 이용할 수 있습니다. <a href="https://www.met.no/en/About-us/privacy">MET Norway 개인정보 안내</a></dd>
+        <dd>예보 출처는 <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway Locationforecast</a>이며 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>에 따라 제공합니다. 앱은 기온을 반올림하고 기상 기호를 한국어로 표시합니다.</dd>
+        <dd>1.0.65 이하 시험판에서는 날씨를 조회할 때 반올림한 좌표와 접속 IP가 Open-Meteo에 전달됩니다. 기존 시험판의 날씨 요청을 중단하려면 앱의 위치 권한을 끌 수 있습니다. <a href="https://open-meteo.com/en/terms">Open-Meteo 이용 및 개인정보 안내</a></dd>
+        <dt>지도 표시 · OpenStreetMap 재단</dt>
+        <dd>‘목표 설정’에서 온라인 지도·주소 조회에 동의한 뒤 장소 선택 지도를 열거나 이동·확대하면 기기가 표시 영역에 해당하는 지도 조각을 요청합니다. 이때 지도 영역과 확대 수준을 나타내는 번호 및 접속 IP 주소가 지도 서비스에 전달됩니다. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap 재단 개인정보처리방침</a></dd>
+        <dt>장소 이름과 주소 검색 · Android의 주소 조회 서비스</dt>
+        <dd>날씨를 켜 현재 지역의 이름을 표시할 때는 위도·경도를 소수점 둘째 자리까지, 이름이 없는 출발지나 도착지의 동네 이름을 찾을 때는 넷째 자리까지 반올림하여 기기의 주소 조회 서비스에 전달합니다. 주소나 장소를 검색하면 직접 입력한 검색어를 전달합니다. 서비스 제공자, 처리 국가 및 보관 기간은 기기의 주소 조회 서비스에 따라 달라집니다. ‘목표 설정 → 온라인 지도·주소 조회 끄기’에서 지도와 경로 장소명 조회를 끌 수 있습니다.</dd>
+      </dl>
+      <p>앱은 광고나 이용 행태 분석을 위한 SDK를 사용하지 않습니다. 이 방침을 GitHub Pages에서 열면 GitHub가 웹사이트 보안을 위해 방문자의 IP 주소를 기록합니다. <a href="https://docs.github.com/ko/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 데이터 처리 안내</a></p>
+    </section>
+
+    <section>
+      <h2>4. 알림 권한과 데이터 보호</h2>
+      <p>정확한 알람 예약, 재부팅 후 예약 복구, 알림, 잠금 화면 전체 표시, 소리 재생과 진동은 사용자가 설정한 알람과 타이머를 전달하는 데 사용합니다. 음성 안내를 켜면 기기에 설치된 오프라인 음성으로 안내 문구를 읽습니다.</p>
+      <p>알람과 위치·측정 기록은 Android가 앱별로 접근을 제한하는 전용 저장공간에 보관합니다. 앱에서 직접 날씨와 지도 서버에 보내는 요청은 HTTPS로 전송합니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 보관 기간, 백업과 삭제</h2>
+      <p>날씨를 끄면 앱의 예보 캐시를 삭제합니다. 날씨를 계속 사용하는 동안에는 새 예보를 저장할 때 24시간이 지나 유효기간이 끝난 캐시를 정리합니다. 최근 선택 장소는 최대 20개, GPS 자동 측정 완료 기록은 최근 30개까지 보관합니다. 일반 스톱워치는 목록에 최근 30개를 표시하며 이전 기록도 기기에 보관합니다. 스톱워치 카드를 지워도 이미 완료한 측정 기록은 남습니다.</p>
+      <p>앱에서 개별 알람과 타이머를 삭제하고 측정 기록 목록에서 선택한 기록을 삭제할 수 있습니다. 장소와 측정 기록을 포함한 기기 내 앱 데이터 전체를 지우려면 휴대전화 설정에서 이 앱의 <strong>저장공간 → 데이터 삭제</strong>를 선택하거나 앱을 제거하세요.</p>
+      <p>‘더보기 → 알람 목록 백업’을 선택하면 알람 설정과 최근 울림 기록 등을 사용자가 고른 위치에 JSON 파일로 저장합니다. 클라우드 저장소를 고르면 해당 제공자가 파일을 보관합니다. 내보낸 백업은 앱 삭제 후에도 남으므로 백업을 저장한 곳에서 별도로 삭제할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 개발자 및 개인정보 문의</h2>
+      <p>개발자는 팔천조입니다. 개인정보의 열람·정정·삭제 또는 처리정지 요청은 <a href="mailto:gusibzo@gmail.com">gusibzo@gmail.com</a>으로 보내주세요. 이메일로 문의하면 회신을 위해 보내는 분의 이메일 주소와 직접 작성한 내용을 확인합니다.</p>
+    </section>
+  </main>
+</body>
+</html>
